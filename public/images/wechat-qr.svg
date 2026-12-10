@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="0 0 240 240" role="img" aria-label="微信二维码示例">
+  <rect width="240" height="240" rx="18" fill="#FFFFFF"/>
+  <g fill="#2E2E2E">
+    <path d="M26 26h54v54H26zM34 34h38v38H34zM42 42h22v22H42z"/>
+    <path d="M160 26h54v54h-54zM168 34h38v38h-38zM176 42h22v22h-22z"/>
+    <path d="M26 160h54v54H26zM34 168h38v38H34zM42 176h22v22H42z"/>
+  </g>
+  <g fill="#456E87">
+    <path d="M96 26h12v12H96zM120 26h12v12h-12zM144 38h12v12h-12zM96 50h12v12H96zM132 50h12v12h-12zM108 62h12v12h-12zM144 62h12v12h-12zM96 74h12v12H96zM120 74h12v12h-12zM168 96h12v12h-12zM192 96h12v12h-12zM180 108h12v12h-12zM204 108h12v12h-12zM168 120h12v12h-12zM192 132h12v12h-12zM180 144h12v12h-12zM204 156h12v12h-12zM26 96h12v12H26zM50 96h12v12H50zM38 108h12v12H38zM62 120h12v12H62zM26 132h12v12H26zM50 144h12v12H50zM74 156h12v12H74zM96 160h12v12H96zM120 172h12v12h-12zM144 160h12v12h-12zM108 184h12v12h-12zM132 196h12v12h-12zM96 208h12v12H96zM156 196h12v12h-12zM180 184h12v12h-12z"/>
+  </g>
+  <circle cx="120" cy="120" r="29" fill="#FFFFFF"/>
+  <circle cx="120" cy="120" r="24" fill="#EAF2F7"/>
+  <path d="M128 108a14 14 0 1 0 4 20 15 15 0 0 1-4-20z" fill="#5C8AA5"/>
+  <text x="120" y="233" text-anchor="middle" font-family="PingFang SC, sans-serif" font-size="11" fill="#8A8A8A">示例二维码 · 上线前请替换</text>
+</svg>

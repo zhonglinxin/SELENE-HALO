@@ -1,0 +1,25 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "moonstone-atelier",
+  "main": ".open-next/worker.js",
+  "compatibility_date": "2026-12-01",
+  "compatibility_flags": [
+    "nodejs_compat",
+    "global_fetch_strictly_public"
+  ],
+  "assets": {
+    "directory": ".open-next/assets",
+    "binding": "ASSETS"
+  },
+  "services": [
+    {
+      "binding": "WORKER_SELF_REFERENCE",
+      "service": "moonstone-atelier"
+    }
+  ],
+  "images": {
+    "binding": "IMAGES"
+  }
+  // 生产密钥用 `npx wrangler secret put DIFY_API_KEY` 注入，不要写在这里。
+  // DIFY_API_URL / DIFY_API_BASE_URL 已有默认值，通常无需配置。
+}
